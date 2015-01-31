@@ -1,3 +1,3 @@
 Welcome to the GrafanaDashboards wiki!
 
-* Summary of Dashboards
+* [OpenTSDB](OpenTSDB) Dashboards
